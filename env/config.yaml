@@ -1,0 +1,11 @@
+server:
+  port: 8080
+  mode: debug
+
+database:
+  driver: sqlite
+  dsn: blog.db
+
+jwt:
+  secret: my-blog-secret-key
+  expire_hours: 24
